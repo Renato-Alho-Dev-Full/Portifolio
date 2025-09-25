@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio - Renato Nascimento Alho</title>
+  <link rel="stylesheet" href="Port.css">
+
+  <!-- Estilos principais -->
+ 
+
+  <!-- Font Awesome para ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Biblioteca de animação AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header>
+    <!-- Sua foto de perfil -->
+    <img src="foto_de_perfil..jpeg" alt="Foto de Renato Nascimento Alho" data-aos="zoom-in">
+    <h1 data-aos="zoom-in"> Renato Alho  </h1>
+    <p data-aos="fade-up" data-aos-delay="200">
+      Estudante de ADS | Desenvolvedor em Formação | Projetos Reais em TI
+    </p>
+  </header>
+
+  <!-- Sobre mim -->
+  <section data-aos="fade-right">
+    <h2>Sobre mim</h2>
+    <p>
+      Olá! Sou estudante de Análise e Desenvolvimento de Sistemas, disciplinado e dedicado, 
+      com ambição de crescimento na área de tecnologia. Já desenvolvi projetos práticos, 
+      como uma calculadora de consumo de energia solar, sistemas em Flask e soluções web. 
+      Meu foco é aprender continuamente e aplicar o que aprendo em projetos úteis.
+    </p>
+  </section>
+
+  <!-- Projetos -->
+  <section>
+    <h2 data-aos="fade-down">Projetos</h2>
+    <div class="projetos">
+      <div class="card" data-aos="flip-left">
+        <h3>⚡ Calculadora de Consumo Solar</h3>
+        <p>Ferramenta para estimar consumo e eficiência de painéis solares. Feita em Python, 
+        com aplicação real em empresa de energia solar.</p>
+      </div>
+      <div class="card" data-aos="flip-up" data-aos-delay="150">
+        <h3>🛒 Sistema de Pedidos Online</h3>
+        <p>Aplicação em Flask + Bootstrap para pedidos práticos em atacado. 
+        Inclui gestão de clientes e integração com banco de dados.</p>
+      </div>
+      <div class="card" data-aos="flip-right" data-aos-delay="300">
+        <h3>📚 Simulado para Concursos</h3>
+        <p>Projeto web para treinar questões e simular provas de concursos. 
+        Combina front-end moderno e lógica de backend.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section data-aos="fade-up">
+    <h2>Contato</h2>
+    <p style="text-align:center;">Vamos conversar? Entre em contato pelos links abaixo:</p>
+    <div class="contatos">
+      <a href="https://github.com/" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+      <a href="https://linkedin.com/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+      <a href="mailto:seuemail@email.com"><i class="fas fa-envelope"></i> E-mail</a>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>© 2025 - Portfólio de Renato Nascimento Alho</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    
+    AOS.init({
+      duration: 1000,   // duração da animação
+      once: false        // anima apenas uma vez
+    });
+  </script>
+</body>
+</html>
